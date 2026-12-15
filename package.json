@@ -2,6 +2,7 @@
   "name": "diet-me",
   "version": "2.0.0",
   "private": true,
+  "packageManager": "pnpm@12.6.0",
   "author": "Volodymyr <vgerun97@gmail.com> (https://volodymyr-g.vercel.app)",
   "description": "Take a photo. Get calories, protein, fat, and carbs. Simple as that.",
   "scripts": {
